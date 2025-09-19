@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback de Usuário</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+    <h2 class="mb-4">Exemplos de Feedback</h2>
+
+    
+    <div class="alert alert-success" role="alert">
+      ✅ Operação realizada com sucesso!
+    </div>
+
+    <div class="alert alert-warning" role="alert">
+      ⚠️ Atenção: Você está prestes a excluir este item.
+    </div>
+
+    <div class="alert alert-danger" role="alert">
+      ❌ Erro: Ocorreu um problema ao processar sua solicitação.
+    </div>
+
+    <div class="alert alert-info" role="alert">
+      ℹ️ Informação: Novo curso disponível em nossa plataforma.
+    </div>
+
+    
+    <div class="alert alert-primary" role="alert">
+      Novo recurso disponível! Veja mais detalhes em nossa 
+      <a href="#" class="alert-link">página de novidades</a>.
+    </div>
+
+    
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+      Este é um alerta que pode ser fechado pelo usuário.
+      <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Fechar"></button>
+    </div>
+
+    <hr>
+
+    
+    <button class="btn btn-primary" id="showToastBtn">Mostrar Notificação</button>
+
+    
+    <div class="toast-container position-fixed top-0 end-0 p-3">
+      <div id="myToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header">
+          <strong class="me-auto">Notificação</strong>
+          <small>Agora</small>
+          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Fechar"></button>
+        </div>
+        <div class="toast-body">
+          🎉 Sua operação foi concluída com sucesso!
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    
+    const toastTrigger = document.getElementById('showToastBtn')
+    const toastLive = document.getElementById('myToast')
+    if (toastTrigger) {
+      toastTrigger.addEventListener('click', () => {
+        const toast = new bootstrap.Toast(toastLive)
+        toast.show()
+      })
+    }
+  </script>
+</body>
+</html>

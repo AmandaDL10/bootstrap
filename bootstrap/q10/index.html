@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perfil do Usuário</title>
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <div class="container py-5">
+
+    
+    <div class="row mb-4 align-items-center">
+      
+      <div class="col-md-3 text-center">
+        <img src="e1ee126c-9002-4c7e-88fb-26313c985bdf.jpg" alt="Foto de Perfil" class="img-fluid rounded-circle shadow">
+      </div>
+
+     
+      <div class="col-md-9">
+        <h2 class="mb-1">Amanda Dantas</h2>
+        <p class="text-muted">Desenvolvedora Web | Apaixonada por tecnologia e design</p>
+        <div class="d-flex gap-2">
+          
+          <button class="btn btn-primary">
+            <i class="bi bi-pencil-square me-1"></i> Editar Perfil
+          </button>
+          <button class="btn btn-success">
+            <i class="bi bi-person-plus-fill me-1"></i> Adicionar Amigo
+          </button>
+        </div>
+      </div>
+    </div>
+
+    
+    <ul class="nav nav-tabs mb-3" id="profileTabs" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="posts-tab" data-bs-toggle="tab" data-bs-target="#posts" type="button" role="tab">Minhas Postagens</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="friends-tab" data-bs-toggle="tab" data-bs-target="#friends" type="button" role="tab">Lista de Amigos</button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="photos-tab" data-bs-toggle="tab" data-bs-target="#photos" type="button" role="tab">Galeria de Fotos</button>
+      </li>
+    </ul>
+
+   
+    <div class="tab-content" id="profileTabsContent">
+      
+      
+      <div class="tab-pane fade show active" id="posts" role="tabpanel">
+        <div class="row g-3">
+          <div class="col-md-6">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Postagem 1</h5>
+                <p class="card-text">Hoje aprendi algo novo sobre Bootstrap e queria compartilhar!</p>
+                <button class="btn btn-outline-primary btn-sm">Curtir</button>
+                <button class="btn btn-outline-secondary btn-sm">Comentar</button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            <div class="card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-title">Postagem 2</h5>
+                <p class="card-text">Fiz uma nova logo para um projeto pessoal, o que acham?</p>
+                <button class="btn btn-outline-primary btn-sm">Curtir</button>
+                <button class="btn btn-outline-secondary btn-sm">Comentar</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="tab-pane fade" id="friends" role="tabpanel">
+        <ul class="list-group">
+          <li class="list-group-item"><i class="bi bi-person-circle me-2"></i> João Silva</li>
+          <li class="list-group-item"><i class=
